@@ -1,0 +1,121 @@
+{
+  "eventTitle": "Chandrayaan-3 Mission",
+  "summary": "The Chandrayaan-3 mission is a lunar exploration mission conducted by the Indian Space Research Organisation (ISRO). The mission's propulsion module has successfully completed two flybys of the Moon, providing vital insights and data. The mission is a significant milestone in India's space exploration program, with future missions, including Chandrayaan-4, planned for 2028.",
+  "timeline": [
+    {
+      "date": "2025-04-25",
+      "milestone": "Chandrayaan-3 landing site discovery",
+      "details": "Researchers discovered primitive lunar mantle materials at the Chandrayaan-3 landing site, providing valuable insights into the Moon's composition and formation.",
+      "sources": [
+        "Nature"
+      ]
+    },
+    {
+      "date": "2025-11-13",
+      "milestone": "Chandrayaan-3 returns to Moon's orbit",
+      "details": "The Chandrayaan-3 propulsion module returned to the Moon's orbit, marking a significant milestone in the mission.",
+      "sources": [
+        "India Today"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "milestone": "Chandrayaan-3 completes first flyby",
+      "details": "The Chandrayaan-3 propulsion module completed its first flyby of the Moon, sending critical data back to Earth.",
+      "sources": [
+        "The Logical Indian",
+        "ETV Bharat"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "milestone": "Chandrayaan-3 completes second flyby",
+      "details": "The Chandrayaan-3 propulsion module completed its second flyby of the Moon, providing further insights into the Moon's composition and geology.",
+      "sources": [
+        "The Logical Indian",
+        "ETV Bharat"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "milestone": "ISRO confirms Chandrayaan-3's orbit",
+      "details": "ISRO confirmed that the Chandrayaan-3 propulsion module is in the Moon's dominant orbit, marking a significant achievement in the mission.",
+      "sources": [
+        "The New Indian Express"
+      ]
+    },
+    {
+      "date": "2025-11-17",
+      "milestone": "Chandrayaan-4 mission confirmed",
+      "details": "ISRO confirmed that the Chandrayaan-4 mission is scheduled for 2028, marking a significant milestone in India's space exploration program.",
+      "sources": [
+        "Indian Masterminds"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "milestone": "Chandrayaan-3's propulsion module gets pulled by Moon's gravity",
+      "details": "The Chandrayaan-3 propulsion module was pulled by the Moon's gravity, allowing it to complete its second flyby.",
+      "sources": [
+        "ETV Bharat"
+      ]
+    },
+    {
+      "date": "2025-11-14",
+      "milestone": "Chandrayaan-3 shares vital insights",
+      "details": "The Chandrayaan-3 propulsion module shared vital insights into the Moon's composition and geology, providing valuable data for future missions.",
+      "sources": [
+        "The Logical Indian"
+      ]
+    }
+  ],
+  "keyHighlights": [
+    "Chandrayaan-3 propulsion module completes two flybys of the Moon",
+    "Chandrayaan-3 provides vital insights into the Moon's composition and geology",
+    "Chandrayaan-4 mission confirmed for 2028",
+    "ISRO achieves significant milestone in India's space exploration program",
+    "Chandrayaan-3's propulsion module gets pulled by Moon's gravity"
+  ],
+  "sources": [
+    {
+      "name": "India Today",
+      "credibility": "high",
+      "url": "https://www.indiatoday.in/"
+    },
+    {
+      "name": "The Logical Indian",
+      "credibility": "medium",
+      "url": "https://thelogicalindian.com/"
+    },
+    {
+      "name": "ETV Bharat",
+      "credibility": "medium",
+      "url": "https://www.etvbharat.com/"
+    },
+    {
+      "name": "Nature",
+      "credibility": "high",
+      "url": "https://www.nature.com/"
+    },
+    {
+      "name": "Indian Masterminds",
+      "credibility": "low",
+      "url": "https://www.indianmasterminds.com/"
+    }
+  ],
+  "consistencyScore": 90,
+  "discrepancies": [
+    "Conflicting information about the exact date of the Chandrayaan-3 landing site discovery"
+  ],
+  "entities": {
+    "people": [],
+    "organizations": [
+      "Indian Space Research Organisation (ISRO)",
+      "Nature"
+    ],
+    "locations": [
+      "India",
+      "Moon"
+    ]
+  }
+}
