@@ -1,0 +1,6 @@
+# Ignore API keys or secrets
+.env
+*.ipynb
+
+# Ignore notebooks with secrets
+News_Analysis.ipynb
